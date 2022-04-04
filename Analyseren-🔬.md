@@ -8,4 +8,4 @@ Om verder te gaan in het tot het product komen van dit eindproject via de volgen
 * Data updaten op de server via een formulier.
 * Data verwijderen op de server via een formulier.
 
-Nu ik een beter idee heb van de opdracht en de functionaliteiten van het eindproduct kan ik door gaan naar de volgende fase.
+Nu ik een beter idee heb van de opdracht en de functionaliteiten van het eindproduct kan ik door gaan naar de [volgende fase](https://github.com/beaupd/the-web-is-for-everyone-PE-crud-form/wiki/Ontwerpen-%E2%9C%8F%EF%B8%8F).
