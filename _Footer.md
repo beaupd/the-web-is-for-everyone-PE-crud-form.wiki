@@ -1,1 +1,1 @@
-By Beau Dekker
+By [Beau Dekker](https://github.com/beaupd/)
