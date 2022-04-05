@@ -6,9 +6,12 @@ De schets hierboven is een schets van de het enhanced design met 4 flows van fun
 * UPDATE -> een entry updaten.
 * DELETE -> een entry verijderen.
 
-En nu om te kijken wat voor functies ik nodig heb en in hoeverre deze ondersteund zijn ga ik kijken welke javascript en css ik ga gebruiken voor de flows van de functies.
+En nu om te kijken wat voor functies ik nodig heb en in hoeverre deze ondersteund zijn ga ik kijken welke javascript, html en css ik ga gebruiken voor de flows van de functies.
 
 Aldus hieronder de javascript benodigdheden en oplossingen op knelpunten:
+> JAVASCRIPT ALGEMEEN
+* querySelector wordt niet overal ondersteund. Daarom gebruik ik getElementBy...
+
 > CREATE
 * Voor de create functie heb ik een formulier nodig dit wordt overal ondersteund. 
 * Als fetch api niet werkt dan worden de volgende stappen niet gedaan en wordt het formulier gewoon helemaal op de backend afgehandelt.
@@ -33,3 +36,7 @@ Hieronder zijn de CSS benodigdheden en de oplossingen daar waar knelpunten ontst
 * Voor het maken van layouts heb ik flex nodig. Dit wordt niet overal ondersteund. Om dit op te lossen maak ik gebruik van float en inline-block.
 * Voor het maken van layouts heb ik grid nodig. Dit wordt niet overal ondersteund. Om dit op telossen maak ik gebruik van float en inline-block.
 * De rest wordt allemaal ondersteund.
+
+Hieronder zijn de HTML benodigdheden en oplossingen daar waar knelpunten ontstaan door onvolledige ondersteuning.
+> MARKUP
+* Alle tags worden in principe ondersteund zodat ze nog wel bruikbaar zijn, alleen zijn bepaalde accessibility waardes geassocieert per html tag niet in elke browser ondersteund.
