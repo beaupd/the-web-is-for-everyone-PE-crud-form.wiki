@@ -30,6 +30,7 @@ Aldus hieronder de javascript benodigdheden en oplossingen op knelpunten:
 
 > DELETE
 * Voor de DELETE functie heb ik de fetch api nodig als deze niet werkt dan is er een formulier die een delete http request stuurt met een id.
+* Alert voor een confirmation popup box wordt overal ondersteund.
 
 Hieronder zijn de CSS benodigdheden en de oplossingen daar waar knelpunten ontstaan door onvolledige ondersteuning.
 > STYLING
