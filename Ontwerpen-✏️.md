@@ -5,3 +5,8 @@ De schets hierboven is een schets van de het enhanced design met 4 flows van fun
 * READ -> de entries bekijken en eentje individueel bekijken.
 * UPDATE -> een entry updaten.
 * DELETE -> een entry verijderen.
+
+En nu om te kijken wat voor functies ik nodig heb en in hoeverre deze ondersteund zijn ga ik kijken welke javascript en css ik ga gebruiken voor de flows van de functies.
+
+> CREATE
+* asdasd
