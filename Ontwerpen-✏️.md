@@ -8,6 +8,7 @@ De schets hierboven is een schets van de het enhanced design met 4 flows van fun
 
 En nu om te kijken wat voor functies ik nodig heb en in hoeverre deze ondersteund zijn ga ik kijken welke javascript en css ik ga gebruiken voor de flows van de functies.
 
+Aldus hieronder de javascript benodigdheden en oplossingen op knelpunten:
 > CREATE
 * Voor de create functie heb ik een formulier nodig dit wordt overal ondersteund. 
 * Als fetch api niet werkt dan worden de volgende stappen niet gedaan en wordt het formulier gewoon helemaal op de backend afgehandelt.
@@ -26,3 +27,9 @@ En nu om te kijken wat voor functies ik nodig heb en in hoeverre deze ondersteun
 
 > DELETE
 * Voor de DELETE functie heb ik de fetch api nodig als deze niet werkt dan is er een formulier die een delete http request stuurt met een id.
+
+Hieronder zijn de CSS benodigdheden en de oplossingen daar waar knelpunten ontstaan door onvolledige ondersteuning.
+> STYLING
+* Voor het maken van layouts heb ik flex nodig. Dit wordt niet overal ondersteund. Om dit op te lossen maak ik gebruik van float en inline-block.
+* Voor het maken van layouts heb ik grid nodig. Dit wordt niet overal ondersteund. Om dit op telossen maak ik gebruik van float en inline-block.
+* De rest wordt allemaal ondersteund.
