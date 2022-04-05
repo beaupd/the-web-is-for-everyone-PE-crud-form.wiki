@@ -9,4 +9,20 @@ De schets hierboven is een schets van de het enhanced design met 4 flows van fun
 En nu om te kijken wat voor functies ik nodig heb en in hoeverre deze ondersteund zijn ga ik kijken welke javascript en css ik ga gebruiken voor de flows van de functies.
 
 > CREATE
-* asdasd
+* Voor de create functie heb ik een formulier nodig dit wordt overal ondersteund. 
+* Als fetch api niet werkt dan worden de volgende stappen niet gedaan en wordt het formulier gewoon helemaal op de backend afgehandelt.
+* In dit formulier zitten velden met types. Input types word niet overal ondersteund. Gelukkig is er nog een client sided validation handler en nog uiteindelijk nog een validation op de node backend.
+* Een javascript validatie de types nogmaals checken. De datatypes die voorkomen in dit project zijn strings en ints. parseInt wordt overal ondersteund om strings te valideren gebruik ik RegExp dit wordt ook overal ondersteund.
+
+> READ
+* Voor de READ functie heb ik de fetch api nodig als deze niet werkt dan is er een knop die een html met alle entries er al in returned.
+* Voor de select functie heb ik de fetch api nodig als deze niet werkt dan zit de gegevens om naar een individuele entry te gaan in de eerder beschreven pagina in de entry verstopt, zodat je direct een entry pagina kan opvragen van de server.
+
+> UPDATE
+* Voor de Update functie heb ik een formulier nodig dit wordt overal ondersteund.
+* Als fetch api niet werkt dan worden de volgende stappen niet gedaan en wordt het formulier gewoon helemaal op de backend afgehandelt.
+* In dit formulier zitten velden met types. Input types word niet overal ondersteund. Gelukkig is er nog een client sided validation handler en nog uiteindelijk nog een validation op de node backend.
+* Een javascript validatie de types nogmaals checken. De datatypes die voorkomen in dit project zijn strings en ints. parseInt wordt overal ondersteund om strings te valideren gebruik ik RegExp dit wordt ook overal ondersteund.
+
+> DELETE
+* Voor de DELETE functie heb ik de fetch api nodig als deze niet werkt dan is er een formulier die een delete http request stuurt met een id.
